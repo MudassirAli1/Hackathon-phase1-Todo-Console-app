@@ -76,4 +76,6 @@ python test_validation.py
 ```
 
 ### Run through
+ ```bash
  python -m todo_app.main
+```
